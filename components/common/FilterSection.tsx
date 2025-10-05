@@ -7,18 +7,20 @@ import SortBy from './SortBy'
 
 const  FilterSection = () => {
   return (
-    <div className='flex justify-between items-center'>
-    <div className='flex gap-x-4'>
+    <div className='w-full flex justify-between items-center'>
+    <div className='flex gap-x-2 sm:gap-x-4'>
         {
             FILTERS.map((f, index) => (
                 <Pill key={index} filter={f}/>
             ))
         }
-
+        <div className='w-full'>
         <Dropdown />
+
+        </div>
     </div>
 
-    <div className='flex flex-row-reverse gap-x-4'>
+    <div className='w-full flex flex-row-reverse gap-x-4'>
         <SortBy />
     </div>
 

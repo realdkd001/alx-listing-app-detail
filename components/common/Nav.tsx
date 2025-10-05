@@ -6,7 +6,7 @@ import { NAVITEMSFIELD } from '@/interfaces'
 
 const Nav = () => {
     return (
-        <div className='w-full pl-10'>
+        <div className='w-full pl-10 overflow-hidden'>
             <nav className='flex items-center gap-x-11 w-full h-22 overflow-x-scroll [scrollbar-width:none] 
   [-ms-overflow-style:none] 
   [&::-webkit-scrollbar]:hidden overflow-y-hidden'>

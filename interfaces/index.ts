@@ -46,7 +46,17 @@ export interface InputProps {
   type: string;
 }
 
+export interface ReviewsProp {
+  avatar: string,
+  name: string,
+  comment: string,
+  rating: number,
+}
+
 export interface PropertyProps {
+  id: number;
+  reviews: ReviewsProp[],
+  description: string;
   name: string;
   address: {
     state: string;

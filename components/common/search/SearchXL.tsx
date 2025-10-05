@@ -1,13 +1,14 @@
 import React from 'react'
-import Input from './Input'
-import { SEARCHFIELD, MagniferIcon } from '@/constants'
-import Divide from './Divide'
+import Input from '../Input'
+import { SEARCHFIELDXL, MagniferIcon } from '@/constants'
+import Divide from '../Divide'
 import Image from 'next/image'
 
-const SearchBar = () => {
+function SearchXL() {
     return (
-        <div className="w-184 h-14.5 grid grid-cols-16 items-center rounded-[60px] px-4 border border-coloraccent">
-            {SEARCHFIELD.map((f, index) => (
+        <div className="w-184 h-14.5 grid grid-cols-16 items-center 
+        rounded-[60px] px-4 border border-coloraccent">
+            {SEARCHFIELDXL.map((f, index) => (
                 <div
                     key={index}
                     className={index === 0 ? "col-span-6" : "col-span-3"}
@@ -18,7 +19,7 @@ const SearchBar = () => {
                             placeholder={f.placeholder}
                             type={f.type}
                         />
-                        {index !== SEARCHFIELD.length-1 && <Divide style={"w-[1px] h-6"} />}
+                        {index !== SEARCHFIELDXL.length - 1 && <Divide style={"w-[1px] h-6"} />}
                     </div>
 
                 </div>
@@ -37,4 +38,4 @@ const SearchBar = () => {
     )
 }
 
-export default SearchBar
+export default SearchXL

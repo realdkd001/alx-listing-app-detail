@@ -5,13 +5,20 @@ import { CaseMinimalistic } from '../../../constants';
 
 const HeaderNotification = () => {
   return (
-    <div className='flex justify-center font-Quicksand items-center text-[#EBEBEB] flex-row h-12 bg-colorPrimary w-full gap-x-8'>
-      <div>
-        <Image src={CaseMinimalistic} width={24} height={24} alt='Case logo' />
-      </div>
-      <p className='text-base'>{HeaderNotificationText}</p>
+    <div className='flex justify-center font-Quicksand items-center 
+    text-[#EBEBEB] flex-row h-23 sm:h-12 bg-colorPrimary w-full px-4 sm:px-0'>
 
-      <button className='bg-colorSecondary text-sm w-[86px] h-[30px] rounded-[50px]'> More Info</button>
+      <div className='mt-4 sm:mt-0 flex justify-center items-center gap-x-4 sm:gap-x-8'>
+        <div>
+          <Image src={CaseMinimalistic} width={24} height={24} alt='Case logo' />
+        </div>
+        <p className='text-xs sm:text-base font-semibold tracking-wide'>{HeaderNotificationText}</p>
+
+        <button className="bg-colorSecondary whitespace-nowrap text-xs sm:text-sm  px-4 py-2 sm:py-2 sm:px-6 rounded-[50px]">
+          More Info
+        </button>
+      </div>
+
     </div>
   )
 }

@@ -150,12 +150,12 @@ export const NAVITEMS: NAVITEMSFIELD[] = [
     imgsrc: "/assets/icons/castles.svg",
   },
 ]
-export const SEARCHFIELD: SearchField[] = [
+export const SEARCHFIELDXL: SearchField[] = [
   {
     tag: "location",
     type: "text",
     label: "Location",
-    placeholder: "Search for destination"
+    placeholder: "Location"
   },
   {
     tag: "check_in",
@@ -176,9 +176,41 @@ export const SEARCHFIELD: SearchField[] = [
     placeholder: "Add guest"
   }
 ]
+
+export const SEARCHFIELDSM: SearchField[] = [
+  {
+    tag: "location",
+    label: "Where to",
+    type: "text",
+    placeholder: "Location"
+  },
+  {
+    tag: "check_out",
+    label: "",
+    type: "date",
+    placeholder: "Date"
+  },
+  {
+    tag: "people",
+    label: "",
+    type: "text",
+    placeholder: "Add guest"
+  }
+]
 export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
   {
+    id: 1,
+    description: `Feel like exploring the Dominican? Start the day with a hike on one of Playa Moron’s many trails. Weave your way around the gated community to find secluded sandy coves for swimming and paddleboarding. When you’Feel like exploring the Dominican? Start the day with a hike on one of Playa Moron’s many trails. Weave your way around the gated community to find secluded sandy coves for swimming and paddleboarding. When you’re ready to chill with friends, the beach house pool awaits. Spend the night entertaining in the outdoor lounge, sipping drinks in the hot tub, and gazing out over incredible ocean views.
+The space
+BEDROOM & BATHROOM• Bedroom 1 - Primary: King size bed, Ensuite bathroom with stand-alone rain shower, Dual vanity, Walk-in closet, Television, Sofa, Deck, Balcony, Ocean view`,
+
     name: "Villa Ocean Breeze",
+    reviews: [{
+      rating: 4.5,
+      comment: "Great Property",
+      name: "Daniel",
+      avatar: "https://realdkd.com"
+    }],
     address: {
       state: "Seminyak",
       city: "Bali",
@@ -196,6 +228,8 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
     discount: ""
   },
   {
+     id: 2,
+    description: ``,
     name: "Mountain Escape Chalet",
     address: {
       state: "Aspen",
@@ -214,6 +248,8 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
     discount: "30"
   },
   {
+     id: 3,
+    description: ``,
     name: "Cozy Desert Retreat",
     address: {
       state: "Palm Springs",
@@ -232,6 +268,8 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
     discount: ""
   },
   {
+     id: 4,
+    description: ``,
     name: "City Lights Penthouse",
     address: {
       state: "New York",
@@ -250,6 +288,8 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
     discount: "15"
   },
   {
+     id: 5,
+    description: ``,
     name: "Riverside Cabin",
     address: {
       state: "Queenstown",
@@ -268,6 +308,8 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
     discount: "20"
   },
   {
+     id: 6,
+    description: ``,
     name: "Modern Beachfront Villa",
     address: {
       state: "Sidemen",
@@ -286,6 +328,8 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
     discount: ""
   },
   {
+    id: 7,
+    description: ``,
     name: "Lakeside Chalet",
     address: {
       state: "Banff",
@@ -304,6 +348,8 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
     discount: "10"
   },
   {
+    id: 8,
+    description: ``,
     name: "Tropical Garden Villa",
     address: {
       state: "Koh Samui",
@@ -322,6 +368,8 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
     discount: "25"
   },
   {
+    id: 9,
+    description: ``,
     name: "Urban Loft",
     address: {
       state: "Berlin",
@@ -340,6 +388,8 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
     discount: ""
   },
   {
+    id: 9,
+    description: ``,
     name: "Secluded Forest Cabin",
     address: {
       state: "Whistler",
@@ -358,6 +408,8 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
     discount: "40"
   },
   {
+    id: 10,
+    description: ``,
     name: "Cliffside Villa",
     address: {
       state: "Amalfi",
@@ -376,6 +428,8 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
     discount: "50"
   },
   {
+    id: 11,
+    description: ``,
     name: "Coastal Escape Villa",
     address: {
       state: "Noosa",
@@ -394,6 +448,8 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
     discount: ""
   },
   {
+    id: 12,
+    description: ``,
     name: "Historical Villa",
     address: {
       state: "Florence",
@@ -412,6 +468,8 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
     discount: "35"
   },
   {
+    id: 13,
+    description: ``,
     name: "Downtown Apartment",
     address: {
       state: "Tokyo",
@@ -430,6 +488,8 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
     discount: ""
   },
   {
+    id: 14,
+    description: ``,
     name: "Luxury Safari Lodge",
     address: {
       state: "Serengeti",
@@ -448,6 +508,8 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
     discount: "20"
   },
   {
+    id: 15,
+    description: ``,
     name: "Countryside Cottage",
     address: {
       state: "Cotswolds",
@@ -466,6 +528,8 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
     discount: "25"
   },
   {
+    id: 16,
+    description: ``,
     name: "Riverfront Mansion",
     address: {
       state: "Paris",
@@ -484,6 +548,8 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
     discount: "30"
   },
   {
+    id: 17,
+    description: ``,
     name: "Ski Chalet",
     address: {
       state: "Zermatt",
@@ -502,6 +568,8 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
     discount: ""
   },
   {
+    id: 18,
+    description: ``,
     name: "Island Paradise Villa",
     address: {
       state: "Mahe",
@@ -519,7 +587,8 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
     image: "/assets/image 3.png",
     discount: "60"
   },
-  {
+  {id: 19,
+    description: ``,
     name: "Clifftop Retreat",
     address: {
       state: "Cape Town",
